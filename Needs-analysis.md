@@ -25,3 +25,7 @@ This page serves to list needs and pain points lived by members, renters of comm
 ### Budgets
 * Budget follow-up
 * Budget Transparency
+### resource sharing
+* Reservation
+### Daily life - misc
+* help demand / offer 

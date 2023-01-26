@@ -45,5 +45,7 @@ This page serves to list needs and pain points lived by members, renters of comm
 * expense approval
 ### resource sharing
 * Reservation
+* Share Parkings
+* Share hardware ( printers, scanners, etc.)
 ### Daily life - misc
 * help demand / offer 

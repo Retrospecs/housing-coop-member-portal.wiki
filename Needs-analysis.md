@@ -11,7 +11,8 @@ This page serves to list needs and pain points lived by members, renters of comm
 * FAQ
 * Documentation
 * Conflict resolution/ guidance
-* 
+* Polls
+
 ### Requests
 * Repairs
 * improvements

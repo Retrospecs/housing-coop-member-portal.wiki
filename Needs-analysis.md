@@ -34,9 +34,11 @@ This page serves to list needs and pain points lived by members, renters of comm
 * Minutes reviews 
 * summary 
 * Meeting planning helper (availability)
+* Meeting replays
 * Committees structure
 ### member selection
-* member application and admissibility
+* member application, admissibility and general information
+* visit planning
 * Onboarding
 * pre-selection
 
@@ -50,3 +52,7 @@ This page serves to list needs and pain points lived by members, renters of comm
 * Share hardware ( printers, scanners, etc.)
 ### Daily life - misc
 * help demand / offer 
+
+### member retroaction
+* members evaluation
+* conflict resolution

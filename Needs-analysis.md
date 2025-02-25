@@ -7,6 +7,8 @@ This page serves to list needs and pain points lived by members, renters of comm
 ### Communication
 * Announcements
 * direct messages 
+** Tone / sentimemt analysis (AI)
+** Problematic behaviour disclosure format- response
 * Questions
 * FAQ
 * Documentation
@@ -15,6 +17,10 @@ This page serves to list needs and pain points lived by members, renters of comm
 
 ### Requests
 * Repairs
+** Picture / video of problem
+** Self repair guides
+** Prioritization
+** 
 * improvements
 * priorisation
 ### Task management
@@ -48,7 +54,7 @@ This page serves to list needs and pain points lived by members, renters of comm
 * expense approval
 ### resource sharing
 * Reservation
-* Share Parkings (ponctual)
+* Share Parkings (Spontaneous ,recurring)
 * Share hardware ( printers, scanners, etc.)
 ### Daily life - misc
 * help demand / offer 

@@ -7,8 +7,8 @@ This page serves to list needs and pain points lived by members, renters of comm
 ### Communication
 * Announcements
 * direct messages 
-** Tone / sentimemt analysis (AI)
-** Problematic behaviour disclosure format- response
+* * Tone / sentimemt analysis (AI)
+* * Problematic behaviour disclosure format- response
 * Questions
 * FAQ
 * Documentation

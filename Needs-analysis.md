@@ -7,10 +7,10 @@ This page serves to list needs and pain points lived by members, renters of comm
 ### Communication
 * Announcements
 * direct messages 
- * Tone / sentimemt analysis (AI)
- * Problematic behaviour disclosure format- response
- * moderation
- * Conflict resolution/ guidance
+  * Tone / sentimemt analysis (AI)
+  * Problematic behaviour disclosure format- response
+  * moderation
+  * Conflict resolution/ guidance
 * Questions
 * FAQ
 * Documentation
@@ -23,9 +23,9 @@ This page serves to list needs and pain points lived by members, renters of comm
 
 ### Repairs
 * Repairs requests
- * Picture / video of problem
- * Self repair guides
- * Prioritization
+  * Picture / video of problem
+  * Self repair guides
+  * Prioritization
 * Repair knowledge base
 * shared cost estimation database
 * Preventitive maintenance schedule
@@ -34,7 +34,7 @@ This page serves to list needs and pain points lived by members, renters of comm
 
 ### Task management
 * Assign tasks
- * acklowledge, schedule, complete, delay 
+  * acklowledge, schedule, complete, delay 
 * Assign responsibility
 * workload balancing
 * Set task reminders

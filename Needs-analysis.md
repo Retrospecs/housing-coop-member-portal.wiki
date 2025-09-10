@@ -53,7 +53,7 @@ This page serves to list needs and pain points lived by members, renters of comm
 * summary  ( AI summaries)
 * Meeting planning helper (availability)
 * Meeting replays
-* Committees structure
+* Committees structure ( orgs and visibility)
 
 ### member selection
 * member application, admissibility and general information

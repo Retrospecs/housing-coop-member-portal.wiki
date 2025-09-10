@@ -45,6 +45,7 @@ This page serves to list needs and pain points lived by members, renters of comm
 * spontaneous decision
 * Policy changes
 * peer evaluations
+* KPI and dashboards
 
 ### Meeting
 * Agenda templates 

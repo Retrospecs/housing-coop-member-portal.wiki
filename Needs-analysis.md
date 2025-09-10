@@ -14,6 +14,7 @@ This page serves to list needs and pain points lived by members, renters of comm
 * Questions
 * FAQ
 * Documentation
+* Knowledge management
 * Polls
 
 ### Requests
@@ -81,3 +82,4 @@ This page serves to list needs and pain points lived by members, renters of comm
 ### member retroaction
 * members evaluation
 * conflict resolution
+* members long term progression "careers"
